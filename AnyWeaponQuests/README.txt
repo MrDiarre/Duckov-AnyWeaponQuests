@@ -1,6 +1,7 @@
 ANY WEAPON FOR KILL QUESTS    |    Escape from Duckov
 
-For the installed version, open meta data\Version.txt in the mod folder.
+To check the installed version, right-click AnyWeaponQuests.dll in Windows
+and open Properties > Details > File version.
 
 This mod includes AI-generated code.
 

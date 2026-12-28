@@ -1,6 +1,6 @@
 # Any Weapon for Kill Quests
 
-**[Download AnyWeaponQuests.zip](https://raw.githubusercontent.com/MrDiarre/Duckov-AnyWeaponQuests/refs/heads/main/downloads/AnyWeaponQuests.zip)** · [Check the version](AnyWeaponQuests/meta%20data/Version.txt)
+**[Download AnyWeaponQuests.zip](https://raw.githubusercontent.com/MrDiarre/Duckov-AnyWeaponQuests/refs/heads/main/downloads/AnyWeaponQuests.zip)**
 
 Use your favorite weapon for standard kill quests in **Escape from Duckov**. The mod removes the weapon restriction from the kill counter and the objective list. You still need the right enemy, number of kills, location, buffs and hit type.
 
@@ -34,7 +34,7 @@ Choose one method. Disable **Ignore Kill Quest Conditions** and other mods that 
 
 If you used GitHub's **Code → Download ZIP**, open `Duckov-AnyWeaponQuests-main` and copy just the [AnyWeaponQuests](AnyWeaponQuests/) folder. Both downloads use the same mod files.
 
-Keep the folder named `AnyWeaponQuests` when updating. The installed version is in `AnyWeaponQuests\meta data\Version.txt`.
+Keep the folder named `AnyWeaponQuests` when updating. To check the installed version in Windows, right-click `AnyWeaponQuests.dll` and choose **Properties → Details → File version**. The first release shows `1.0.0.0`.
 
 ### Steam Workshop
 
@@ -70,7 +70,7 @@ With the game closed, copy `AnyWeaponQuests.dll` from `AnyWeaponQuests\source\bi
 
 The `AnyWeaponQuests` directory is the source for both the install ZIP and the local Workshop upload. Keep the public `info.ini` free of a personal Workshop ID. Preserve the `publishedFileId` in the publisher's local copy when updating an existing Workshop item.
 
-After updating the mod and its version file, run these PowerShell commands from the repository root. Review the staged files and commit the ZIP together with the mod.
+For a new version, update `AssemblyVersion` in `ModBehaviour.cs` and rebuild the DLL. After copying the DLL into the repository’s `AnyWeaponQuests` folder, run these PowerShell commands from the repository root. Review the staged files and commit the ZIP together with the mod.
 
 ```powershell
 git add -- AnyWeaponQuests

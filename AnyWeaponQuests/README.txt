@@ -1,4 +1,6 @@
-ANY WEAPON FOR KILL QUESTS    |    Escape from Duckov    |    1.0
+ANY WEAPON FOR KILL QUESTS    |    Escape from Duckov
+
+For the installed version, open meta data\Version.txt in the mod folder.
 
 This mod includes AI-generated code.
 

@@ -1,5 +1,7 @@
 # Any Weapon for Kill Quests
 
+**[Download AnyWeaponQuests.zip](https://raw.githubusercontent.com/MrDiarre/Duckov-AnyWeaponQuests/refs/heads/main/downloads/AnyWeaponQuests.zip)** · [Check the version](AnyWeaponQuests/meta%20data/Version.txt)
+
 Use your favorite weapon for standard kill quests in **Escape from Duckov**. The mod removes the weapon restriction from the kill counter and the objective list. You still need the right enemy, number of kills, location, buffs and hit type.
 
 ![Official Sniper before and after enabling the mod. The StG 77 requirement disappears. Lordon, the Warehouse Area, the required headshot and the VPO hand-in remain.](Steam-gallery/01-Comparison.png)
@@ -23,16 +25,20 @@ In **Official Sniper**, you can leave the StG 77 at home. Land a headshot on Lor
 
 Choose one method. Disable **Ignore Kill Quest Conditions** and other mods that skip kill requirements. This mod cannot restore checks another mod has disabled.
 
-### Steam Workshop
-
-Subscribe to **Any Weapon for Kill Quests**, start the game and enable it in **Mods**. Harmony is included.
-
 ### Manual installation on Windows
 
-1. Close the game and extract the ZIP.
+1. Close Duckov. Download **AnyWeaponQuests.zip** above and double-click it in File Explorer.
 2. In your Steam Library, right-click **Escape from Duckov** and choose **Manage → Browse local files**.
-3. Open `Duckov_Data\Mods`, creating the `Mods` folder if needed. Copy only the [AnyWeaponQuests](AnyWeaponQuests/) folder into it.
-4. Check that `Duckov_Data\Mods\AnyWeaponQuests\info.ini` sits alongside both DLLs. Launch the game and enable **Any Weapon for Kill Quests** under **Mods**.
+3. Open `Duckov_Data\Mods`, creating `Mods` if needed. Drag the single `AnyWeaponQuests` folder from the ZIP into `Mods`.
+4. Check for `Duckov_Data\Mods\AnyWeaponQuests\info.ini`. Start Duckov and enable **Any Weapon for Kill Quests** under **Mods**.
+
+If you used GitHub's **Code → Download ZIP**, open `Duckov-AnyWeaponQuests-main` and copy just the [AnyWeaponQuests](AnyWeaponQuests/) folder. Both downloads use the same mod files.
+
+Keep the folder named `AnyWeaponQuests` when updating. The installed version is in `AnyWeaponQuests\meta data\Version.txt`.
+
+### Steam Workshop
+
+If you installed via Steam Workshop, enable **Any Weapon for Kill Quests** in **Mods**. Harmony is included.
 
 ## What stays the same
 
@@ -59,6 +65,18 @@ dotnet build .\AnyWeaponQuests\source\AnyWeaponQuests.csproj -c Release -p:Ducko
 ```
 
 With the game closed, copy `AnyWeaponQuests.dll` from `AnyWeaponQuests\source\bin\Release\netstandard2.1\` into the installed mod folder. Keep the included `0Harmony.dll` alongside it.
+
+### Package an update
+
+The `AnyWeaponQuests` directory is the source for both the install ZIP and the local Workshop upload. Keep the public `info.ini` free of a personal Workshop ID. Preserve the `publishedFileId` in the publisher's local copy when updating an existing Workshop item.
+
+After updating the mod and its version file, run these PowerShell commands from the repository root. Review the staged files and commit the ZIP together with the mod.
+
+```powershell
+git add -- AnyWeaponQuests
+git archive --format=zip -o downloads/AnyWeaponQuests.zip (git write-tree) AnyWeaponQuests/
+git add -- downloads/AnyWeaponQuests.zip
+```
 
 ## Credits and license
 

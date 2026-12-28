@@ -1,0 +1,2 @@
+# Keep the install ZIP out of GitHub's full repository archive.
+/downloads export-ignore

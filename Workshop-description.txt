@@ -10,3 +10,6 @@ Enemy type, kill count, map, buffs and hit requirements all still apply. Quests 
 Subscribe and enable Any Weapon for Kill Quests in the Mods menu. Disable Ignore Kill Quest Conditions and other mods that skip quest requirements. Harmony is included.
 
 Inspired by KangyuPL's Ignore Kill Quest Conditions. This independent mod includes AI-generated code. The C# source is included under the MIT License.
+
+[b]Source code[/b]
+https://github.com/MrDiarre/Duckov-AnyWeaponQuests

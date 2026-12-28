@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Managed>$(DuckovPath)\Duckov_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Managed)\TeamSoda.*.dll" Private="false" />
+    <Reference Include="$(Managed)\Unity*.dll" Private="false" />
+    <Reference Include="$(Managed)\ItemStatsSystem.dll" Private="false" />
+    <Reference Include="$(Managed)\FMODUnity.dll" Private="false" />
+    <Reference Include="0Harmony">
+      <HintPath>..\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

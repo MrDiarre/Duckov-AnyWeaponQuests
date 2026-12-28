@@ -1,0 +1,12 @@
+Use your favorite weapon for kill quests. The mod removes the weapon requirement from the kill counter and the objective list.
+
+[b]What changes in Official Sniper?[/b]
+Compare the two quest logs in the gallery. The StG 77 line disappears. You still need to land a headshot on Lordon in the Warehouse Area and hand in the VPO (Lordon Mod). Orange may still suggest the StG-77 in dialogue.
+
+[b]What stays the same?[/b]
+Enemy type, kill count, map, buffs and hit requirements all still apply. Quests that forbid headshots still require you to avoid them. Item hand-ins and rewards are unchanged.
+
+[b]How to use it[/b]
+Subscribe and enable Any Weapon for Kill Quests in the Mods menu. Disable Ignore Kill Quest Conditions and other mods that skip quest requirements. Harmony is included.
+
+Inspired by KangyuPL's Ignore Kill Quest Conditions. This independent mod includes AI-generated code. The C# source is included under the MIT License.
